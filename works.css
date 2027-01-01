@@ -47,7 +47,7 @@
 /* Eclipse */
 .light{background:#000;color:#f0e4e6;height:100vh;min-height:620px}
 .light .air{position:absolute;left:2vw;top:0;height:100%;aspect-ratio:4/5}
-.light .nm{position:absolute;right:calc(var(--pad)*.8);top:50%;translate:calc((.5 - var(--q))*7vw) -50%;font-size:min(11.6vw,30vh);z-index:2;padding:.1em 0 .1em .05em;background:radial-gradient(circle at -6% 50%,#fff3d0,#ffb347 14%,#ff5a5f 34%,#b52a92 60%,#7a2f9a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.light .nm{position:absolute;right:calc(var(--pad)*.8);top:50%;translate:calc((.5 - var(--q))*7vw) -50%;font-size:min(11.6vw,30vh);z-index:2;padding:.1em .08em .1em .05em;margin-right:-.08em;background:radial-gradient(circle at -6% 50%,#fff3d0,#ffb347 14%,#ff5a5f 34%,#b52a92 60%,#7a2f9a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .light .tx{position:absolute;right:var(--pad);bottom:var(--pad);width:min(29vw,24em)}
 
 /* CoinPayments */
