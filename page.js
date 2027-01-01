@@ -84,8 +84,8 @@ window.FILMS=(function(){
   ['wheel','touchstart','keydown','pointerdown'].forEach(function(e){addEventListener(e,free,{passive:true,capture:true})});
   addEventListener('scroll',note,{passive:true});note();
   addEventListener('resize',function(){
-    // same size as before: the browser went through another size without telling, and may have cut the scroll on the way
-    if(innerWidth===lw&&innerHeight===lh)return settle();
+    // same size as before: the browser went through another size without telling, and may have cut the scroll on the way. At the top there is nothing to bring back: at phone size this can come while the page loads, and holding the page there undid the first scroll and stopped its film
+    if(innerWidth===lw&&innerHeight===lh){if(at&&(at.e!==parts[0]||at.p))settle();return}
     if(innerWidth===lw&&Math.abs(innerHeight-lh)<120&&P.low)return;var turned=innerWidth!==lw,small=lw<=820,was=F[lw/lh<.8?'tall':'wide'];lw=innerWidth;lh=innerHeight;if(small!==(lw<=820))$('.menu').open=lw>820;fit();if(turned)settle();else note();
     if(video&&!live&&was!==F[tall()?'tall':'wide']){FILMS.drop(video);start()}
     live&&live.resize()});
